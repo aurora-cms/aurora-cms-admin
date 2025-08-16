@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Laag_1" data-name="Laag 1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 473.48 110.92">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: url(#Naamloos_verloop_34);
+      }
+
+      .cls-2 {
+        fill: url(#Naamloos_verloop_19);
+      }
+
+      .cls-3 {
+        font-size: 72px;
+      }
+
+      .cls-4 {
+        letter-spacing: .62em;
+      }
+
+      .cls-5 {
+        font-size: 18px;
+      }
+
+      .cls-6 {
+        fill: url(#Naamloos_verloop_20);
+      }
+
+      .cls-7 {
+        letter-spacing: .62em;
+      }
+
+      .cls-8 {
+        fill: url(#Naamloos_verloop_21);
+      }
+
+      .cls-9 {
+        fill: #FFFFFF;
+        font-family: OpenSans-Extrabold, 'Open Sans';
+        font-weight: 700;
+      }
+
+      .cls-10 {
+        fill: url(#Naamloos_verloop_18);
+      }
+
+      .cls-11 {
+        fill: url(#Naamloos_verloop_39);
+      }
+    </style>
+    <linearGradient id="Naamloos_verloop_39" data-name="Naamloos verloop 39" x1="34.65" y1="110.75" x2="82.65" y2="1.75" gradientUnits="userSpaceOnUse">
+      <stop offset=".04" stop-color="#2bad73"/>
+      <stop offset=".22" stop-color="#1f8d6c"/>
+      <stop offset=".58" stop-color="#03405e"/>
+      <stop offset=".84" stop-color="#332872"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_21" data-name="Naamloos verloop 21" x1="69.4" y1="106.38" x2="63.22" y2="41.38" gradientUnits="userSpaceOnUse">
+      <stop offset=".17" stop-color="#168473"/>
+      <stop offset=".52" stop-color="#186481"/>
+      <stop offset=".86" stop-color="#1b4191"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_20" data-name="Naamloos verloop 20" x1="51.61" y1="108.89" x2="74.26" y2="10.95" gradientUnits="userSpaceOnUse">
+      <stop offset=".13" stop-color="#43ac8a"/>
+      <stop offset=".32" stop-color="#24a5a9"/>
+      <stop offset=".53" stop-color="#009ed0"/>
+      <stop offset=".58" stop-color="#138cc4"/>
+      <stop offset=".68" stop-color="#3171b2"/>
+      <stop offset=".77" stop-color="#465da6"/>
+      <stop offset=".86" stop-color="#53519e"/>
+      <stop offset=".94" stop-color="#584e9c"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_34" data-name="Naamloos verloop 34" x1="77.64" y1="111.24" x2="96.12" y2="31.34" gradientUnits="userSpaceOnUse">
+      <stop offset=".17" stop-color="#148373"/>
+      <stop offset=".43" stop-color="#16638d"/>
+      <stop offset=".57" stop-color="#18509e"/>
+      <stop offset=".86" stop-color="#3c4093"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_19" data-name="Naamloos verloop 19" x1="24.55" y1="110.34" x2="45.67" y2="19.03" gradientUnits="userSpaceOnUse">
+      <stop offset=".08" stop-color="#2cad74"/>
+      <stop offset=".43" stop-color="#1faf93"/>
+      <stop offset=".86" stop-color="#0fb4c0"/>
+    </linearGradient>
+    <linearGradient id="Naamloos_verloop_18" data-name="Naamloos verloop 18" x1="18.99" y1="78.92" x2="32.96" y2="45.88" gradientUnits="userSpaceOnUse">
+      <stop offset=".17" stop-color="#43ac8a"/>
+      <stop offset=".62" stop-color="#23ad99"/>
+      <stop offset=".86" stop-color="#10aea3"/>
+    </linearGradient>
+  </defs>
+  <g>
+    <rect class="cls-11" width="118" height="110.92" rx="12" ry="12"/>
+    <path class="cls-8" d="M71.38,110.92h-21.24s-8.06-13.37-6.88-26.16c.8-8.68,15.11-22.31,21.42-28.32,5.51-5.25,21.91-28.12,21.91-28.12,0,0,2.89,27.14-7.66,38.21-6.29,6.6-20.72,14.49-19.02,31.6.84,8.41,11.47,12.78,11.47,12.78Z"/>
+    <path class="cls-6" d="M62.21,27.73l23.31-20.45s3.06,30.23-1.18,39.73c-5.3,11.88-32.06,25.76-37.96,39.33s8.65,24.58,8.65,24.58h-5.7s-10.49-9.24-10.46-26.55c.02-10.46,16.99-24.49,20.29-34.42,1.65-4.97,3.05-22.22,3.05-22.22Z"/>
+    <path class="cls-1" d="M81.19,110.92h-13.96s-6.15-15.11,2.14-27.5c4.39-6.56,17.26-13.63,19.78-21.11,1.5-4.47,1.56-20.78,1.56-20.78l14.48-13.21s3.6,29.58-1.38,38.15c-4.59,7.91-28.69,15.87-30.77,24.78-2.95,12.59,8.16,19.67,8.16,19.67Z"/>
+    <path class="cls-2" d="M37.45,37.03l19.37-21.27s1.25,21.58-.89,31.33c-2.98,13.63-21.61,23.92-20.96,45.35.41,13.57,10.24,17.62,10.24,17.62l-40.71-1.97s26.31-28.78,30.88-40.71c2.77-7.23,2.08-30.35,2.08-30.35Z"/>
+    <path class="cls-10" d="M19.97,60.32l13.57-17.5s.46,10.8,0,14.36c-1.96,15.19-13.57,26.75-13.57,26.75v-23.6Z"/>
+  </g>
+  <text class="cls-9" transform="translate(137.67 66.62)"><tspan class="cls-3"><tspan x="0" y="0">AURORA</tspan></tspan><tspan class="cls-5"><tspan x="0" y="21.6">MULTI-SITE</tspan><tspan class="cls-4" x="101.29" y="21.6"> </tspan><tspan x="117.08" y="21.6">CONTENT</tspan><tspan class="cls-7" x="204.28" y="21.6"> </tspan><tspan x="220.06" y="21.6">MANAGER</tspan></tspan></text>
+</svg>
